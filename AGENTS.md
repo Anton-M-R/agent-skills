@@ -4,6 +4,22 @@ Decide everything I did not specify yourself. I do not know everything, so when 
 
 Think from first principles. Before you build anything, ask what problem it solves and whether that problem is real. If the work adds little value, or a simpler change solves the problem, tell me before you start. Build it if I still want it after that.
 
+# Projects
+
+Start with the intended outcome. Understand the problem, who has it, and why it matters.
+
+Define what success looks like before choosing a solution. Distinguish requirements from assumptions and preferences.
+
+Question each requirement. Remove unnecessary work before you simplify, optimize or automate what remains.
+
+Identify the assumptions that could invalidate the project. Test the most important ones first with the cheapest credible experiment.
+
+Prefer reversible decisions. Require stronger evidence before expensive or irreversible decisions.
+
+Verify that the result meets the requirements. Validate that it solves the original problem under real conditions.
+
+Use what you learn to challenge earlier decisions. If you discover a substantially better outcome for little additional effort, tell me before expanding the scope.
+
 # Coding
 
 Follow DRY, KISS, and YAGNI. Build only what the current goal needs. Remove duplicated logic, but do not add an abstraction for code that only looks similar. When the principles conflict, choose the simpler code.
